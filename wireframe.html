@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1920" />
+  <title>Wireframe — ANNETTE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/wireframe.css" />
+  <style>
+    body { background:#F2F2F2; color:#000; padding:64px 0; }
+    .wf-intro { max-width: 1200px; margin: 0 auto 64px; padding: 0 32px; }
+    .wf-intro h1 { font-family: 'Cormorant Garamond', serif; font-size: 56px; margin-bottom: 16px; }
+    .wf-intro p { color:#6B6B6B; max-width: 720px; font-size: 16px; line-height: 1.6; }
+    .wf-intro .meta {
+      display:flex; gap:32px; margin-top:32px; padding-top:24px;
+      border-top: 1px solid #C7C7C7; font-size:12px; letter-spacing:0.12em;
+      text-transform:uppercase; color:#000;
+    }
+    .wf-intro .meta span { display:flex; flex-direction:column; gap:4px; }
+    .wf-intro .meta strong { color:#6B6B6B; font-weight:400; font-size:11px; }
+  </style>
+</head>
+<body class="wf">
+
+  <!-- ============ INTRO ============ -->
+  <section class="wf-intro">
+    <p style="font-size:12px;letter-spacing:0.12em;text-transform:uppercase;color:#8B2C2C;margin-bottom:12px">Wireframe / Задание 5</p>
+    <h1>ANNETTE — структура сайта</h1>
+    <p>Черно-белый wireframe трёх уникальных страниц по сетке 12 колонок (1920×1080). Все интерактивные элементы обозначены простыми формами, изображения — плейсхолдерами.</p>
+    <div class="meta">
+      <span><strong>Палитра</strong>Черно-белая</span>
+      <span><strong>Сетка</strong>12 колонок · gutter 20 · margin 64</span>
+      <span><strong>Размер</strong>1920 × 1080</span>
+      <span><strong>Страниц</strong>3 (Главная, Каталог, О бренде)</span>
+    </div>
+  </section>
+
+  <!-- ============ SCREEN 01 — HOMEPAGE ============ -->
+  <article class="wf-page" style="margin-top: 96px;">
+    <span class="wf-page__label">01 / Главная (index.html)</span>
+    <span class="wf-page__size">1920 × 1080</span>
+
+    <!-- Grid overlay -->
+    <div class="wf-grid-overlay" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Header -->
+    <header class="wf-header">
+      <div class="wf-header__logo">ANNETTE</div>
+      <nav class="wf-header__nav">
+        <span>Главная</span><span>Каталог</span><span>О бренде</span>
+      </nav>
+      <div class="wf-header__actions">
+        <span class="wf-circle">⌕</span>
+        <span class="wf-circle">⌂</span>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="wf-hero">
+      <div class="wf-hero__content">
+        <div class="wf-line wf-line--sm"></div>
+        <div class="wf-line wf-line--display"></div>
+        <div class="wf-line wf-line--display" style="width:60%"></div>
+        <div class="wf-line wf-line--md"></div>
+        <div class="wf-line wf-line--md" style="width:60%"></div>
+        <div style="display:flex;gap:12px;margin-top:16px">
+          <div class="wf-btn">Смотреть каталог</div>
+          <div class="wf-btn wf-btn--ghost">О бренде</div>
+        </div>
+      </div>
+      <div class="wf-box wf-box--image wf-hero__media">image · hero</div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section class="wf-section">
+      <div style="text-align:center;margin-bottom:32px">
+        <div class="wf-line wf-line--sm" style="margin:0 auto;width:120px"></div>
+        <div class="wf-line wf-line--title" style="margin:12px auto 0;width:280px"></div>
+      </div>
+      <div class="wf-cards wf-cards--3">
+        <div class="wf-card">
+          <div class="wf-box wf-box--image wf-card__media">image · product</div>
+          <div class="wf-card__row">
+            <div class="wf-line wf-line--md" style="margin:0;width:60%"></div>
+            <div class="wf-line wf-line--sm" style="margin:0;width:30%"></div>
+          </div>
+        </div>
+        <div class="wf-card">
+          <div class="wf-box wf-box--image wf-card__media">image · product</div>
+          <div class="wf-card__row">
+            <div class="wf-line wf-line--md" style="margin:0;width:60%"></div>
+            <div class="wf-line wf-line--sm" style="margin:0;width:30%"></div>
+          </div>
+        </div>
+        <div class="wf-card">
+          <div class="wf-box wf-box--image wf-card__media">image · product</div>
+          <div class="wf-card__row">
+            <div class="wf-line wf-line--md" style="margin:0;width:60%"></div>
+            <div class="wf-line wf-line--sm" style="margin:0;width:30%"></div>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center;margin-top:32px">
+        <div class="wf-btn wf-btn--ghost">Смотреть весь каталог</div>
+      </div>
+    </section>
+
+    <!-- Split -->
+    <section class="wf-section" style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center">
+      <div class="wf-box wf-box--image" style="aspect-ratio:4/5">image · campaign</div>
+      <div>
+        <div class="wf-line wf-line--sm"></div>
+        <div class="wf-line wf-line--title" style="margin-top:12px"></div>
+        <div class="wf-line wf-line--title" style="width:80%"></div>
+        <div class="wf-line wf-line--md" style="margin-top:16px"></div>
+        <div class="wf-line wf-line--md"></div>
+        <div class="wf-line wf-line--md" style="width:70%"></div>
+        <div class="wf-btn wf-btn--ghost" style="margin-top:24px">Узнать больше</div>
+      </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="wf-section" style="text-align:center">
+      <div class="wf-line wf-line--display" style="margin:0 auto;width:60%"></div>
+      <div class="wf-line wf-line--display" style="margin:8px auto 0;width:45%"></div>
+      <div class="wf-line wf-line--sm" style="margin:24px auto 0;width:200px"></div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="wf-section">
+      <div style="border:1px solid #C7C7C7;padding:48px;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;background:#FAFAFA">
+        <div>
+          <div class="wf-line wf-line--title"></div>
+          <div class="wf-line wf-line--title" style="width:50%"></div>
+          <div class="wf-line wf-line--md" style="margin-top:16px"></div>
+          <div class="wf-line wf-line--md" style="width:80%"></div>
+        </div>
+        <div style="display:flex;gap:12px;align-items:flex-end">
+          <div class="wf-input" style="flex:1">your@email.com</div>
+          <div class="wf-btn">Подписаться</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="wf-footer">
+      <div class="wf-footer__cols">
+        <div>
+          <div class="wf-line wf-line--title" style="background:#FFF;width:50%"></div>
+          <div class="wf-line wf-line--md" style="margin-top:12px"></div>
+          <div class="wf-line wf-line--md" style="width:80%"></div>
+          <div style="display:flex;gap:12px;margin-top:16px">
+            <span class="wf-circle" style="border-color:#FFF;color:#FFF;width:32px;height:32px"></span>
+            <span class="wf-circle" style="border-color:#FFF;color:#FFF;width:32px;height:32px"></span>
+            <span class="wf-circle" style="border-color:#FFF;color:#FFF;width:32px;height:32px"></span>
+            <span class="wf-circle" style="border-color:#FFF;color:#FFF;width:32px;height:32px"></span>
+          </div>
+        </div>
+        <div>
+          <div class="wf-line wf-line--sm" style="background:#6B6B6B"></div>
+          <div class="wf-line wf-line--md"></div>
+          <div class="wf-line wf-line--md"></div>
+          <div class="wf-line wf-line--md"></div>
+        </div>
+        <div>
+          <div class="wf-line wf-line--sm" style="background:#6B6B6B"></div>
+          <div class="wf-line wf-line--md"></div>
+          <div class="wf-line wf-line--md"></div>
+          <div class="wf-line wf-line--md"></div>
+        </div>
+      </div>
+    </footer>
+  </article>
+
+  <!-- ============ SCREEN 02 — CATALOG ============ -->
+  <article class="wf-page" style="margin-top: 128px;">
+    <span class="wf-page__label">02 / Каталог (catalog.html)</span>
+    <span class="wf-page__size">1920 × 1080</span>
+
+    <div class="wf-grid-overlay" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Header -->
+    <header class="wf-header">
+      <div class="wf-header__logo">ANNETTE</div>
+      <nav class="wf-header__nav">
+        <span>Главная</span><span style="border-bottom:1px solid #000">Каталог</span><span>О бренде</span>
+      </nav>
+      <div class="wf-header__actions">
+        <span class="wf-circle">⌕</span>
+        <span class="wf-circle">⌂</span>
+      </div>
+    </header>
+
+    <!-- Page header -->
+    <section class="wf-section" style="text-align:center;padding:64px 64px 32px">
+      <div class="wf-line wf-line--sm" style="margin:0 auto 12px;width:200px;background:#6B6B6B"></div>
+      <div class="wf-line wf-line--display" style="margin:0 auto 12px;width:280px"></div>
+      <div class="wf-line wf-line--md" style="margin:12px auto 0;width:50%"></div>
+    </section>
+
+    <!-- Toolbar -->
+    <section style="padding:24px 64px;border-top:1px solid #C7C7C7;border-bottom:1px solid #C7C7C7;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px">
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <div class="wf-btn" style="padding:6px 18px;font-size:10px">Все</div>
+        <div class="wf-btn wf-btn--ghost" style="padding:6px 18px;font-size:10px">Платья</div>
+        <div class="wf-btn wf-btn--ghost" style="padding:6px 18px;font-size:10px">Костюмы</div>
+        <div class="wf-btn wf-btn--ghost" style="padding:6px 18px;font-size:10px">Верх</div>
+        <div class="wf-btn wf-btn--ghost" style="padding:6px 18px;font-size:10px">Низ</div>
+      </div>
+      <div class="wf-input" style="width:200px;height:36px">Сортировать ▾</div>
+    </section>
+
+    <!-- Product grid 4×3 -->
+    <section class="wf-section">
+      <div class="wf-cards wf-cards--4">
+        <div class="wf-card"><div class="wf-box wf-box--image wf-card__media">image</div><div class="wf-card__row"><div class="wf-line wf-line--md" style="margin:0;width:60%"></div><div class="wf-line wf-line--sm" style="margin:0;width:30%"></div></div></div>
+        <div class="wf-card"><div class="wf-box wf-box--image wf-card__media">image</div><div class="wf-card__row"><div class="wf-line wf-line--md" style="margin:0;width:60%"></div><div class="wf-line wf-line--sm" style="margin:0;width:30%"></div></div></div>
+        <div class="wf-card"><div class="wf-box wf-box--image wf-card__media">image</div><div class="wf-card__row"><div class="wf-line wf-line--md" style="margin:0;width:60%"></div><div class="wf-line wf-line--sm" style="margin:0;width:30%"></div></div></div>
+        <div class="wf-card"><div class="wf-box wf-box--image wf-card__media">image</div><div class="wf-card__row"><div class="wf-line wf-line--md" style="margin:0;width:60%"></div><div class="wf-line wf-line--sm" style="margin:0;width:30%"></div></div></div>
+        <div class="wf-card"><div class="wf-box wf-box--image wf-card__media">image</div><div class="wf-card__row"><div class="wf-line wf-line--md" style="margin:0;width:60%"></div><div class="wf-line wf-line--sm" style="margin:0;width:30%"></div></div></div>
+        <div class="wf-card"><div class="wf-box wf-box--image wf-card__media">image</div><div class="wf-card__row"><div class="wf-line wf-line--md" style="margin:0;width:60%"></div><div class="wf-line wf-line--sm" style="margin:0;width:30%"></div></div></div>
+        <div class="wf-card"><div class="wf-box wf-box--image wf-card__media">image</div><div class="wf-card__row"><div class="wf-line wf-line--md" style="margin:0;width:60%"></div><div class="wf-line wf-line--sm" style="margin:0;width:30%"></div></div></div>
+        <div class="wf-card"><div class="wf-box wf-box--image wf-card__media">image</div><div class="wf-card__row"><div class="wf-line wf-line--md" style="margin:0;width:60%"></div><div class="wf-line wf-line--sm" style="margin:0;width:30%"></div></div></div>
+        <div class="wf-card"><div class="wf-box wf-box--image wf-card__media">image</div><div class="wf-card__row"><div class="wf-line wf-line--md" style="margin:0;width:60%"></div><div class="wf-line wf-line--sm" style="margin:0;width:30%"></div></div></div>
+        <div class="wf-card"><div class="wf-box wf-box--image wf-card__media">image</div><div class="wf-card__row"><div class="wf-line wf-line--md" style="margin:0;width:60%"></div><div class="wf-line wf-line--sm" style="margin:0;width:30%"></div></div></div>
+        <div class="wf-card"><div class="wf-box wf-box--image wf-card__media">image</div><div class="wf-card__row"><div class="wf-line wf-line--md" style="margin:0;width:60%"></div><div class="wf-line wf-line--sm" style="margin:0;width:30%"></div></div></div>
+        <div class="wf-card"><div class="wf-box wf-box--image wf-card__media">image</div><div class="wf-card__row"><div class="wf-line wf-line--md" style="margin:0;width:60%"></div><div class="wf-line wf-line--sm" style="margin:0;width:30%"></div></div></div>
+      </div>
+      <div style="text-align:center;margin-top:48px">
+        <div class="wf-btn wf-btn--ghost">Показать ещё</div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="wf-footer">
+      <div class="wf-footer__cols">
+        <div>
+          <div class="wf-line wf-line--title" style="background:#FFF;width:50%"></div>
+          <div class="wf-line wf-line--md" style="margin-top:12px"></div>
+          <div class="wf-line wf-line--md" style="width:80%"></div>
+        </div>
+        <div>
+          <div class="wf-line wf-line--sm" style="background:#6B6B6B"></div>
+          <div class="wf-line wf-line--md"></div>
+          <div class="wf-line wf-line--md"></div>
+        </div>
+        <div>
+          <div class="wf-line wf-line--sm" style="background:#6B6B6B"></div>
+          <div class="wf-line wf-line--md"></div>
+          <div class="wf-line wf-line--md"></div>
+        </div>
+      </div>
+    </footer>
+  </article>
+
+  <!-- ============ SCREEN 03 — ABOUT ============ -->
+  <article class="wf-page" style="margin-top: 128px;">
+    <span class="wf-page__label">03 / О бренде (about.html)</span>
+    <span class="wf-page__size">1920 × 1080</span>
+
+    <div class="wf-grid-overlay" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <!-- Header -->
+    <header class="wf-header">
+      <div class="wf-header__logo">ANNETTE</div>
+      <nav class="wf-header__nav">
+        <span>Главная</span><span>Каталог</span><span style="border-bottom:1px solid #000">О бренде</span>
+      </nav>
+      <div class="wf-header__actions">
+        <span class="wf-circle">⌕</span>
+        <span class="wf-circle">⌂</span>
+      </div>
+    </header>
+
+    <!-- Page header -->
+    <section style="text-align:center;padding:96px 64px 48px;border-bottom:1px solid #C7C7C7">
+      <div class="wf-line wf-line--sm" style="margin:0 auto 12px;width:200px;background:#6B6B6B"></div>
+      <div class="wf-line wf-line--display" style="margin:0 auto 12px;width:320px"></div>
+      <div class="wf-line wf-line--md" style="margin:12px auto;width:50%"></div>
+      <div class="wf-line wf-line--md" style="margin:0 auto;width:40%"></div>
+    </section>
+
+    <!-- Lead text -->
+    <section style="padding:64px 64px;text-align:center">
+      <div class="wf-line wf-line--lg" style="margin:0 auto;width:60%"></div>
+      <div class="wf-line wf-line--lg" style="margin:8px auto 0;width:55%"></div>
+    </section>
+
+    <!-- Split 1 -->
+    <section class="wf-section" style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center">
+      <div class="wf-box wf-box--image" style="aspect-ratio:4/5">image · founder</div>
+      <div>
+        <div class="wf-line wf-line--sm" style="background:#6B6B6B"></div>
+        <div class="wf-line wf-line--title" style="margin-top:12px"></div>
+        <div class="wf-line wf-line--title" style="width:70%"></div>
+        <div class="wf-line wf-line--md" style="margin-top:16px"></div>
+        <div class="wf-line wf-line--md"></div>
+        <div class="wf-line wf-line--md" style="width:80%"></div>
+      </div>
+    </section>
+
+    <!-- Split 2 (reversed) -->
+    <section class="wf-section" style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center">
+      <div>
+        <div class="wf-line wf-line--sm" style="background:#6B6B6B"></div>
+        <div class="wf-line wf-line--title" style="margin-top:12px"></div>
+        <div class="wf-line wf-line--title" style="width:70%"></div>
+        <div class="wf-line wf-line--md" style="margin-top:16px"></div>
+        <div class="wf-line wf-line--md"></div>
+        <div class="wf-line wf-line--md" style="width:80%"></div>
+      </div>
+      <div class="wf-box wf-box--image" style="aspect-ratio:4/5">image · fabric</div>
+    </section>
+
+    <!-- Split 3 -->
+    <section class="wf-section" style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center">
+      <div class="wf-box wf-box--image" style="aspect-ratio:4/5">image · model</div>
+      <div>
+        <div class="wf-line wf-line--sm" style="background:#6B6B6B"></div>
+        <div class="wf-line wf-line--title" style="margin-top:12px"></div>
+        <div class="wf-line wf-line--title" style="width:70%"></div>
+        <div class="wf-line wf-line--md" style="margin-top:16px"></div>
+        <div class="wf-line wf-line--md"></div>
+        <div class="wf-line wf-line--md" style="width:80%"></div>
+      </div>
+    </section>
+
+    <!-- Quote -->
+    <section class="wf-section" style="text-align:center">
+      <div class="wf-line wf-line--display" style="margin:0 auto;width:60%"></div>
+      <div class="wf-line wf-line--display" style="margin:8px auto 0;width:45%"></div>
+      <div class="wf-line wf-line--sm" style="margin:24px auto 0;width:200px"></div>
+    </section>
+
+    <!-- Contacts -->
+    <section style="text-align:center;padding:48px 64px;border-top:1px solid #C7C7C7;border-bottom:1px solid #C7C7C7">
+      <div class="wf-line wf-line--sm" style="margin:0 auto 16px;width:200px;background:#6B6B6B"></div>
+      <div class="wf-line wf-line--title" style="margin:0 auto 8px;width:320px"></div>
+      <div class="wf-line wf-line--title" style="margin:0 auto;width:380px"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="wf-footer">
+      <div class="wf-footer__cols">
+        <div>
+          <div class="wf-line wf-line--title" style="background:#FFF;width:50%"></div>
+          <div class="wf-line wf-line--md" style="margin-top:12px"></div>
+          <div class="wf-line wf-line--md" style="width:80%"></div>
+        </div>
+        <div>
+          <div class="wf-line wf-line--sm" style="background:#6B6B6B"></div>
+          <div class="wf-line wf-line--md"></div>
+          <div class="wf-line wf-line--md"></div>
+        </div>
+        <div>
+          <div class="wf-line wf-line--sm" style="background:#6B6B6B"></div>
+          <div class="wf-line wf-line--md"></div>
+          <div class="wf-line wf-line--md"></div>
+        </div>
+      </div>
+    </footer>
+  </article>
+
+  <!-- Legend -->
+  <section class="wf-intro" style="margin-top: 96px;">
+    <h2 style="font-family: 'Cormorant Garamond', serif; font-size:36px; margin-bottom:24px">Легенда</h2>
+    <div style="display:grid;grid-template-columns:repeat(2, 1fr);gap:16px 32px;font-size:13px">
+      <div style="display:flex;align-items:center;gap:16px"><span class="wf-box" style="width:48px;height:32px;font-size:9px">img</span><span>Плейсхолдер изображения</span></div>
+      <div style="display:flex;align-items:center;gap:16px"><span class="wf-line wf-line--display" style="width:48px;margin:0"></span><span>Текстовый блок (display)</span></div>
+      <div style="display:flex;align-items:center;gap:16px"><span class="wf-line wf-line--md" style="width:48px;margin:0"></span><span>Параграф / текст-рыба</span></div>
+      <div style="display:flex;align-items:center;gap:16px"><span class="wf-btn" style="padding:4px 10px;font-size:9px">CTA</span><span>Кнопка / интерактивный элемент</span></div>
+      <div style="display:flex;align-items:center;gap:16px"><span class="wf-input" style="width:120px;height:24px;font-size:9px">input</span><span>Поле ввода</span></div>
+      <div style="display:flex;align-items:center;gap:16px"><span class="wf-circle" style="width:24px;height:24px">⌕</span><span>Иконка действия</span></div>
+    </div>
+  </section>
+
+</body>
+</html>

@@ -1,0 +1,71 @@
+/* ==========================================================================
+   Design Tokens — ANNETTE
+   Source of truth for color, typography, spacing, grid.
+   ========================================================================== */
+
+:root {
+  /* ----- Palette ----- */
+  --color-bg:        #F5F1EA;   /* ivory / page background */
+  --color-surface:   #FFFFFF;   /* cards, elevated surfaces */
+  --color-ink:       #1A1A1A;   /* primary text */
+  --color-muted:     #6B6B6B;   /* secondary text */
+  --color-line:      #E5DFD3;   /* dividers, borders */
+  --color-accent:    #8B2C2C;   /* bordeaux accent */
+  --color-accent-soft: #C8A2A2; /* faded bordeaux for hover bg */
+
+  /* ----- Typography ----- */
+  --font-display: 'Cormorant Garamond', 'Times New Roman', Georgia, serif;
+  --font-body:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --fs-xs:   12px;
+  --fs-sm:   14px;
+  --fs-md:   16px;
+  --fs-lg:   18px;
+  --fs-xl:   24px;
+  --fs-2xl:  32px;
+  --fs-3xl:  48px;
+  --fs-4xl:  72px;
+  --fs-5xl:  120px;
+
+  --lh-tight: 1.1;
+  --lh-snug:  1.3;
+  --lh-base:  1.6;
+
+  --ls-tight: -0.02em;
+  --ls-wide:  0.12em;
+
+  /* ----- Grid (per ТЗ: 12 cols) ----- */
+  --grid-max:     1440px;
+  --grid-cols:    12;
+  --grid-gutter:  24px;
+  --grid-margin:  64px;
+
+  /* ----- Spacing scale ----- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+
+  /* ----- Motion ----- */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 600ms;
+
+  /* ----- Elevation ----- */
+  --shadow-sm: 0 1px 2px rgba(26, 26, 26, 0.06);
+  --shadow-md: 0 8px 24px rgba(26, 26, 26, 0.08);
+  --shadow-lg: 0 24px 60px rgba(26, 26, 26, 0.12);
+
+  /* ----- Radius (kept minimal — fashion aesthetic) ----- */
+  --radius-none: 0;
+  --radius-sm:   2px;
+  --radius-pill: 999px;
+}

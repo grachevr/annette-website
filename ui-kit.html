@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UI Kit — ANNETTE</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+
+  <!-- ===== Header (live component) ===== -->
+  <header class="c-header">
+    <div class="container">
+      <div class="c-header__inner">
+        <a href="index.html" class="c-header__logo">ANNETTE</a>
+        <nav class="c-header__nav" aria-label="Главная навигация">
+          <a href="index.html">Главная</a>
+          <a href="catalog.html">Каталог</a>
+          <a href="about.html">О бренде</a>
+          <a href="ui-kit.html" class="is-active">UI Kit</a>
+        </nav>
+        <div class="c-header__actions">
+          <div class="c-header__search" data-search-box>
+            <button class="c-header__icon-btn" data-search-toggle aria-label="Поиск">
+              <svg class="c-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            </button>
+            <input class="c-input" type="search" placeholder="Поиск по каталогу..." aria-label="Поиск" />
+          </div>
+          <button class="c-header__icon-btn" aria-label="Корзина">
+            <svg class="c-icon" viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"></path><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M6 6L4 3H2"></path></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Page hero ===== -->
+  <section class="c-page-header">
+    <div class="container">
+      <p class="c-page-header__eyebrow">Design System</p>
+      <h1 class="c-page-header__title">UI Kit</h1>
+      <p class="c-page-header__lead">Библиотека компонентов и токенов, на которой собран сайт ANNETTE. Каждый компонент имеет префикс <code>.c-*</code> и переиспользуется на всех страницах.</p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <!-- ===== Color palette ===== -->
+    <section class="p-uikit__section">
+      <h2>Палитра</h2>
+      <p class="u-eyebrow">Tokens · color-*</p>
+      <div class="p-uikit__swatches">
+        <div class="p-uikit__swatch">
+          <div class="p-uikit__swatch-tile" style="background:#F5F1EA"></div>
+          <div class="p-uikit__swatch-meta"><strong>Ivory</strong>#F5F1EA</div>
+        </div>
+        <div class="p-uikit__swatch">
+          <div class="p-uikit__swatch-tile" style="background:#FFFFFF;border-bottom:1px solid var(--color-line)"></div>
+          <div class="p-uikit__swatch-meta"><strong>Surface</strong>#FFFFFF</div>
+        </div>
+        <div class="p-uikit__swatch">
+          <div class="p-uikit__swatch-tile" style="background:#1A1A1A"></div>
+          <div class="p-uikit__swatch-meta"><strong>Ink</strong>#1A1A1A</div>
+        </div>
+        <div class="p-uikit__swatch">
+          <div class="p-uikit__swatch-tile" style="background:#6B6B6B"></div>
+          <div class="p-uikit__swatch-meta"><strong>Muted</strong>#6B6B6B</div>
+        </div>
+        <div class="p-uikit__swatch">
+          <div class="p-uikit__swatch-tile" style="background:#E5DFD3"></div>
+          <div class="p-uikit__swatch-meta"><strong>Line</strong>#E5DFD3</div>
+        </div>
+        <div class="p-uikit__swatch">
+          <div class="p-uikit__swatch-tile" style="background:#8B2C2C"></div>
+          <div class="p-uikit__swatch-meta"><strong>Accent</strong>#8B2C2C</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Typography ===== -->
+    <section class="p-uikit__section">
+      <h2>Типографика</h2>
+      <p class="u-eyebrow">Cormorant Garamond · Inter</p>
+
+      <div class="p-uikit__type-row">
+        <span style="font-family:var(--font-display);font-size:72px;line-height:1">Display 72</span>
+        <code>--fs-4xl / Cormorant</code>
+      </div>
+      <div class="p-uikit__type-row">
+        <span style="font-family:var(--font-display);font-size:48px">Heading 48</span>
+        <code>--fs-3xl / Cormorant</code>
+      </div>
+      <div class="p-uikit__type-row">
+        <span style="font-family:var(--font-display);font-size:32px">Subhead 32</span>
+        <code>--fs-2xl / Cormorant</code>
+      </div>
+      <div class="p-uikit__type-row">
+        <span style="font-family:var(--font-body);font-size:18px">Body Lead 18 · Refined silhouettes and sensual femininity</span>
+        <code>--fs-lg / Inter</code>
+      </div>
+      <div class="p-uikit__type-row">
+        <span style="font-family:var(--font-body);font-size:16px">Body 16 · Базовый размер текста для абзацев и описаний</span>
+        <code>--fs-md / Inter</code>
+      </div>
+      <div class="p-uikit__type-row">
+        <span class="u-eyebrow">Eyebrow / Caption · 12px</span>
+        <code>--fs-xs / Inter</code>
+      </div>
+    </section>
+
+    <!-- ===== Buttons ===== -->
+    <section class="p-uikit__section">
+      <h2>Кнопки</h2>
+      <p class="u-eyebrow">Component · .c-button</p>
+      <div class="p-uikit__row">
+        <button class="c-button c-button--primary">В корзину</button>
+        <button class="c-button c-button--ghost">Подробнее</button>
+        <a href="#" class="c-button c-button--text">Смотреть всё</a>
+      </div>
+    </section>
+
+    <!-- ===== Inputs ===== -->
+    <section class="p-uikit__section">
+      <h2>Поля ввода</h2>
+      <p class="u-eyebrow">Component · .c-input</p>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:720px">
+        <div>
+          <label class="u-eyebrow" style="display:block;margin-bottom:8px">Текстовое поле</label>
+          <input class="c-input" type="text" placeholder="Ваше имя" />
+        </div>
+        <div>
+          <label class="u-eyebrow" style="display:block;margin-bottom:8px">Поиск</label>
+          <div class="c-input-group">
+            <svg class="c-icon c-icon--sm" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input class="c-input" type="search" placeholder="Найти в каталоге..." />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Icons ===== -->
+    <section class="p-uikit__section">
+      <h2>Иконки</h2>
+      <p class="u-eyebrow">Component · .c-icon · 24×24 stroke</p>
+      <div class="p-uikit__icon-preview">
+        <div class="p-uikit__icon-item">
+          <svg class="c-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+          search
+        </div>
+        <div class="p-uikit__icon-item">
+          <svg class="c-icon" viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"></path><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M6 6L4 3H2"></path></svg>
+          cart
+        </div>
+        <div class="p-uikit__icon-item">
+          <svg class="c-icon" viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+          heart
+        </div>
+        <div class="p-uikit__icon-item">
+          <svg class="c-icon" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4 21v-1a8 8 0 0 1 16 0v1"></path></svg>
+          user
+        </div>
+        <div class="p-uikit__icon-item">
+          <svg class="c-icon" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12,5 19,12 12,19"></polyline></svg>
+          arrow
+        </div>
+        <div class="p-uikit__icon-item">
+          <svg class="c-icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg>
+          instagram
+        </div>
+        <div class="p-uikit__icon-item">
+          <svg class="c-icon" viewBox="0 0 24 24"><path d="M21 4L3 11l7 3 3 7z"></path></svg>
+          telegram
+        </div>
+        <div class="p-uikit__icon-item">
+          <svg class="c-icon" viewBox="0 0 24 24"><path d="M3 5h4l2 5-2 1a11 11 0 0 0 5 5l1-2 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 7 2 2 0 0 1 5 5"></path></svg>
+          vk
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Product cards ===== -->
+    <section class="p-uikit__section">
+      <h2>Карточка товара</h2>
+      <p class="u-eyebrow">Component · .c-product-card</p>
+      <div class="p-uikit__cards-preview">
+        <article class="c-product-card">
+          <div class="c-product-card__media">
+            <img src="https://images.unsplash.com/photo-1583846783214-7229a91b20ed?w=600&q=80" alt="Marlene dress" />
+            <span class="c-product-card__tag">New</span>
+            <div class="c-product-card__overlay">
+              <button class="c-button c-button--primary">В корзину</button>
+            </div>
+          </div>
+          <div class="c-product-card__info">
+            <div>
+              <h3 class="c-product-card__name">Marlene</h3>
+              <p class="c-product-card__meta">Платье · шёлк</p>
+            </div>
+            <span class="c-product-card__price">28 900 ₽</span>
+          </div>
+        </article>
+
+        <article class="c-product-card">
+          <div class="c-product-card__media">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=80" alt="Coco suit" />
+            <div class="c-product-card__overlay">
+              <button class="c-button c-button--primary">В корзину</button>
+            </div>
+          </div>
+          <div class="c-product-card__info">
+            <div>
+              <h3 class="c-product-card__name">Coco</h3>
+              <p class="c-product-card__meta">Костюм · твид</p>
+            </div>
+            <span class="c-product-card__price">46 500 ₽</span>
+          </div>
+        </article>
+
+        <article class="c-product-card">
+          <div class="c-product-card__media">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80" alt="Edith blouse" />
+            <span class="c-product-card__tag">Bestseller</span>
+            <div class="c-product-card__overlay">
+              <button class="c-button c-button--primary">В корзину</button>
+            </div>
+          </div>
+          <div class="c-product-card__info">
+            <div>
+              <h3 class="c-product-card__name">Edith</h3>
+              <p class="c-product-card__meta">Блуза · креп</p>
+            </div>
+            <span class="c-product-card__price">17 200 ₽</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Chips ===== -->
+    <section class="p-uikit__section">
+      <h2>Фильтр-чипы</h2>
+      <p class="u-eyebrow">Component · .c-chip</p>
+      <div class="p-uikit__row">
+        <button class="c-chip is-active">Все</button>
+        <button class="c-chip">Платья</button>
+        <button class="c-chip">Костюмы</button>
+        <button class="c-chip">Верх</button>
+        <button class="c-chip">Низ</button>
+      </div>
+    </section>
+
+    <!-- ===== Section heading ===== -->
+    <section class="p-uikit__section">
+      <h2>Заголовок секции</h2>
+      <p class="u-eyebrow">Component · .c-section-heading</p>
+      <div class="c-section-heading">
+        <span class="c-section-heading__eyebrow">Best of the season</span>
+        <h3 class="c-section-heading__title">Бестселлеры</h3>
+        <div class="c-section-heading__divider"></div>
+      </div>
+    </section>
+
+    <!-- ===== Quote ===== -->
+    <section class="p-uikit__section">
+      <h2>Цитата-баннер</h2>
+      <p class="u-eyebrow">Component · .c-quote</p>
+      <div class="c-quote">
+        <p class="c-quote__text">«Follow your dreams. With ANNETTE you'll succeed!»</p>
+        <p class="c-quote__attr">Anna Prokopovich, designer</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer (live component) ===== -->
+  <footer class="c-footer">
+    <div class="container">
+      <div class="c-footer__grid">
+        <div class="c-footer__brand">
+          <h2>ANNETTE</h2>
+          <p>Изысканные силуэты и чувственная женственность в каждой детали. Бренд Анны Прокопович.</p>
+          <div class="c-footer__socials">
+            <a class="c-footer__social" href="#" aria-label="Instagram">
+              <svg class="c-icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"></circle></svg>
+            </a>
+            <a class="c-footer__social" href="#" aria-label="VK">
+              <svg class="c-icon" viewBox="0 0 24 24"><path d="M3 5h4l2 5-2 1a11 11 0 0 0 5 5l1-2 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 7 2 2 0 0 1 5 5"></path></svg>
+            </a>
+            <a class="c-footer__social" href="#" aria-label="Telegram">
+              <svg class="c-icon" viewBox="0 0 24 24"><path d="M21 4L3 11l7 3 3 7z"></path></svg>
+            </a>
+            <a class="c-footer__social" href="#" aria-label="Pinterest">
+              <svg class="c-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="M11 22l1.5-6M9 9a3 3 0 1 1 6 0c0 2-1.5 4-3.5 4S9 11.5 9 9z"></path></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3>По вопросам</h3>
+          <ul class="c-footer__list">
+            <li><a href="tel:+79312398677">+7 (931) 239-86-77</a></li>
+            <li><a href="mailto:annaprokopovichh@yandex.ru">annaprokopovichh@yandex.ru</a></li>
+            <li>пн–вс · 11:00–20:00</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Навигация</h3>
+          <ul class="c-footer__list">
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="about.html">О бренде</a></li>
+            <li><a href="#">Доставка и возврат</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="c-footer__bottom">
+        <span>© 2026 ANNETTE</span>
+        <span>Made with care · Saint Petersburg</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
